@@ -7,7 +7,7 @@ Wij developers willen een steeds nieuwere en interactievere ervaring creëren vo
 Progressive Enhancement is onmisbaar voor ons, zeker in het teken van toegankelijkheid die alleen maar belangrijker wordt in ons vak. Het internet is voor iedereen en daar moeten we geen onderscheid in maken. Iedereen moet zich welkom voelen en verder geholpen worden, op hun eigen manier. 
 
 
-### ## Bronnen:
+### Bronnen:
 
 Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). Geraadpleegd op 15 april 2021, van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement 
 
