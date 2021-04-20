@@ -43,5 +43,4 @@ Wanneer ik iemand geliket heb, wil ik een chat starten met diegene, zodat ik hem
 -	Bericht versturen.
 
 
-/Users/zahraahmadi/Desktop/Schermafbeelding 2021-04-19 om 11.07.10.png
 
