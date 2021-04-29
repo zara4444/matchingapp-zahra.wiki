@@ -1,9 +1,9 @@
 ## HTML
 
-![](path/to/html.png)
+![](codeplan/html.png)
 
 
 
 ## CSS
 
-![](path/to/css.png)
+![](codeplan/css.png)
