@@ -1,1 +1,1 @@
-Welcome to the block-tech wiki!
+Matching app voor boeknerds die hun favoriete boek kunnen invoeren en elkaar op basis van die informatie kunnen liken of disliken. 
