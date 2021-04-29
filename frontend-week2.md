@@ -1,6 +1,6 @@
 ## HTML
 
-![](codeplan/html.png)
+![](codeplan/html.png width="300px")
 
 
 
