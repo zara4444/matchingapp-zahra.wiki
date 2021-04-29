@@ -1,9 +1,10 @@
 ## HTML
 
-![](codeplan/html.png width="300px")
 
-
+<img src="codeplan/html.png" width="300px">
 
 ## CSS
 
-![](codeplan/css.png)
+
+
+<img src="codeplan/css.png" width="300px">
