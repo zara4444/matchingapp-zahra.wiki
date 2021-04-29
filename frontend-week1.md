@@ -1,6 +1,6 @@
 # Frontend week 1 - Progressive Enhancement Findings
 
-# Desk Research Progressive Enhancement
+### Desk Research Progressive Enhancement
 
 Tegenwoordig werken we met veel verschillende apparaten waarmee we websites bezoeken en daardoor ontstaat er verschillen in browsermogelijkheden. Hierbij gaat het niet alleen om gebruikers die niet de laatste versie van een browser gebruiken, maar ook gebruikers die bepaalde dingen, zoals de visuele kant (het CSS bijvoorbeeld) niet meekrijgen, doordat ze een beperking hebben. 
 
