@@ -4,8 +4,9 @@
 * [Requirements](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/requirements)
 * [Interface](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/interface)
 * [Design & Styling](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/design)
-* [Frontend Week 1](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week1)
-* [Frontend Week 2](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week2)
+* [Frontend Week 1 - Progressive Enhancement](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week1)
+* [Frontend Week 2 - Codeplan](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/)
+* [Frontend Week 3 - Research Scope & Context](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/)frontend-week3)
 ## Configuration
 * [Version Control](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/versioncontrol)
 * [Text Editor](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/editor)
