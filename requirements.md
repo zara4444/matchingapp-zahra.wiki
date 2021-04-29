@@ -19,4 +19,4 @@
 -	Drukken op een knop en het systeem moet daarop reageren.
 -	Nieuwe chatpagina open met die persoon.
 -	Kunnen typen.
--	Bericht versturen.
+-	Bericht versturen.  

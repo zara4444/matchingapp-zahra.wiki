@@ -12,3 +12,4 @@ Progressive Enhancement is onmisbaar voor ons, zeker in het teken van toegankeli
 Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). Geraadpleegd op 15 april 2021, van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement 
 
 Ontwikkelen met progressive enhancement · Fronteers. (2015, 18 mei). Geraadpleegd op 15 april 2021, van https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement 
+  

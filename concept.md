@@ -18,4 +18,4 @@ Boekenliefhebbers die gematched willen worden op basis van hun favoriete boek.
 
 ### Gekozen feature:
 
-Wanneer ik iemand geliket heb, wil ik een chat starten met diegene, zodat ik hem/haar beter leer kennen.
+Wanneer ik iemand geliket heb, wil ik een chat starten met diegene, zodat ik hem/haar beter leer kennen. 
