@@ -1,9 +1,9 @@
 ## HTML
 
-![](html.png)
+![](path/to/html.png)
 
 
 
 ## CSS
 
-![](css.png)
+![](path/to/css.png)
