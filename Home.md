@@ -1,1 +1,1 @@
-Matching app voor boeknerds die hun favoriete boek kunnen invoeren en elkaar op basis van die informatie kunnen liken of disliken. 
+Matching app voor boeknerds die hun favoriete boek kunnen invoeren en met elkaar op basis van die informatie kunnen chatten.

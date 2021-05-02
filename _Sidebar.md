@@ -23,5 +23,4 @@
 
 ## Meta 
 * [Feedback](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/feedback)
-* [Progress](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/progress)
-* [Resources](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/resources)
+
