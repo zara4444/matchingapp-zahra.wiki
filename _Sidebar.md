@@ -3,6 +3,7 @@
 * [Job Stories](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/story)
 * [Requirements](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/requirements)
 * [Design en Styling: Interface](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/interface)
+* [Research Development Tooling](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/research-devtools)
 ## Frontend
 * [Frontend Week 1 - Progressive Enhancement](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week1)
 * [Frontend Week 2 - Codeplan](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week2)
