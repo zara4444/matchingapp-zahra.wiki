@@ -26,15 +26,3 @@ Waar dit allemaal op neer komt is om het leven van de developer(s) gemakkelijker
 
 Ik werk met Visual Studio Code, omdat ik het fijn vind dat ik alles op één plek kan hebben. Zo schrijf ik code, zie ik mijn mappenstructuur aan de linkerkant en kan ik tegelijkertijd mijn terminal openen en commando’s invoeren en de wijzingen zie ik dan gelijk in mijn bestanden getoond worden. Ik ben geen fan van tientallen tabbladen en programma’s open te hebben staan en VS Code maakt het voor mij mogelijk om overzicht te hebben over mijn werkzaamheden. Ik maak verder geen gebruik van extensions, wel heb ik de json viewer en package.json geïnstalleerd. Daarmee hoef ik niet steeds meer handmatig ‘npm run dev’ in mijn terminal in te voeren en kan ik door één klikje mijn server runnen. Om mijn wijzigingen van mijn lokale wiki te pushen naar de Github wiki, gebruik ik Github Desktop. Dat vind ik een heel overzichtelijk en fijn programma om mee te werken en het pushen gaat ook heel snel.
 Verder doe ik niks met prompts, aliases en kleuren. Dit komt omdat ik niet zoveel met mijn terminal doe, maar ik zie het nut ervan wel in als je een fanatieke terminal gebruiker bent. Dan zijn deze toepassingen heel handig en nuttevol.
-
-## Linter & formatter in my own project:
-
-Ik heb voor deze opdracht ESLint gebruikt en Prettier als Formatter. Ik werd er in eerste instantie een beetje door overweldigd, omdat ik ineens tientallen problems zag. Maar toen ik er doorheen liep en naar de problemen keek, werd ik helemaal blij door hoe ik dat door middel van ESLint en Prettier kon herstellen en verbeteren. Heel vaak kijk je door dingen heen en valt het je niet op en deze tools kunnen je echt helpen.
-
-### Wat doet ESLint?
-
-Deze tool analyseert je code en geeft aan als er fouten in je code zitten. Het zorgt ervoor dat je code consistent blijft en dat fouten gedetecteerd en voorkomen worden. zo geeft het je een melding als er een fout in je code zit, bijv: een function is aangemaakt, maar er wordt niks mee gedaan. ESLint geeft opties om je fouten te verbeteren.
-
-### Wat doet Prettier?
-
-Prettier is een Formatter, dus het voornamelijke doel hiervan is om je code structureren en het is toepasbaar op vele programmeertalen, zoals JS, HTML, CSS, JSON en frameworks als React en Vue. Prettier denkt meer aan komma-stijlen, keyword-spacing enz.
