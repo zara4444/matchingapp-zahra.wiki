@@ -1,6 +1,6 @@
 # Frontend week 2 - Codeplan
 
-Dit is mijn codeplan. 
+Dit is mijn codeplan.
 
 ## HTML
 

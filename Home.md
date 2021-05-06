@@ -1,1 +1,1 @@
-Matching app voor boeknerds die hun favoriete boek kunnen invoeren en met elkaar op basis van die informatie kunnen chatten.
+Bookmatch is een matching app voor boekennerds die hun favoriete boek kunnen invoeren en op basis daarvan kunnen gebruikers elkaar liken/disliken.

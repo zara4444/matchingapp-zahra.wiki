@@ -1,15 +1,10 @@
 # Requirements List
 
--	Ik voer mijn gegevens in.
--   Ik start de chat en kom met een andere persoon in een chatruimte te zitten.
--	Ik zie de naam van de persoon bovenaan het scherm staan.
--	Ik kan nu een tekstbericht intypen. 
--	Ik stuur mijn eerste bericht naar die persoon en het verschijnt op het scherm in een tekstvak.
--	Nu moet ik wachten op het antwoord van mijn tegenpartij.
+Wanneer ik binnen de app ben, wil ik een overzicht zien van mensen, zodat ik hen kan liken of disliken.
 
-### Benodigdheden:
-
--	Gegevens invoeren.
--	Nieuwe chatpagina openen.
--	Kunnen typen.
--	Bericht versturen.  
+- Ik land op de homepagina.
+- Ik zie een lijst van gebruikers.
+- Ik kijk naar hun favoriete boek.
+- Het spreekt me aan en ik druk op de checkbox.
+- Vervolgens klik ik op de knop 'like this person'.
+- De gelikete persoon verschijnt nu in de pagina 'liked people'.

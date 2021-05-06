@@ -1,9 +1,8 @@
 # Concept
 
-Matching applicatie idee: App voor boekennerds, op basis van favoriete boek matchen. 
+Matching applicatie idee: App voor boekennerds, op basis van favoriete boek matchen.
 
-Gebruikers moeten hun favoriete boek invoeren in de app en op basis van die informatie worden mensen gematched en in een chatruimte gebracht. 
+Bookmatch is een matching app voor boekennerds die hun favoriete boek kunnen invoeren en op basis daarvan kunnen gebruikers elkaar liken/disliken.
 
 Target audience:
 Boekenliefhebbers die gematched willen worden op basis van hun favoriete boek.
-
