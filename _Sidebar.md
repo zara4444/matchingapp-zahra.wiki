@@ -14,9 +14,6 @@
 
 ## Configuration
 
-- [Version Control](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/versioncontrol)
-- [Command Line](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/cli)
-- [Coding standards](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/codingstandards)
 - [Linters](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/linters)
 - [Deployment](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/deployment)
 
