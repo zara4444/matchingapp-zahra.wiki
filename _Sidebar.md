@@ -12,7 +12,7 @@
 - [Frontend Week 1 - Progressive Enhancement](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week1)
 - [Frontend Week 2 - Codeplan](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week2)
 - [Frontend Week 3 - Research Scope & Context](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week3)
-- [Frontend Week 3 - Research Scope & Context](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week4)
+- [Frontend Week 4 - Research Hoisting & Closures](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week4)
 
 ## Configuration
 
