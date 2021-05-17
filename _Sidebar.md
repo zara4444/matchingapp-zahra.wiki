@@ -22,12 +22,12 @@
 
 ## Backend
 
-## Server-side
+### Server-side
 
 - [Templating engine](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/templating)
 - [Database structure](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/database)
 
-## Client-side
+### Client-side
 
 - [JavaScript concepts](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/javascript)
 
