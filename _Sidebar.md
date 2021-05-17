@@ -1,4 +1,4 @@
-## Concept
+## Project Tech
 
 - [Benchmark matching apps](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/benchmark)
 - [Concept](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/concept)
@@ -8,6 +8,11 @@
 - [Research Development Tooling](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/research-devtools)
 - [Refactoring Code](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/refactor)
 
+### Configuration
+
+- [Linters](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/linters)
+- [Deployment](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/deployment)
+
 ## Frontend
 
 - [Frontend Week 1 - Progressive Enhancement](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week1)
@@ -15,10 +20,7 @@
 - [Frontend Week 3 - Research Scope & Context](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week3)
 - [Frontend Week 4 - Research Hoisting & Closures](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/frontend-week4)
 
-## Configuration
-
-- [Linters](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/linters)
-- [Deployment](https://github.com/ZahraAhmadi4/matchingapp-zahra/wiki/deployment)
+## Backend
 
 ## Server-side
 
