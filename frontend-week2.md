@@ -1,6 +1,4 @@
-# Frontend week 2 - Codeplan
-
-Dit is mijn codeplan.
+# Frontend week 2 - Codeplan (Progressive Enhancement in mijn eigen code)
 
 ## HTML
 

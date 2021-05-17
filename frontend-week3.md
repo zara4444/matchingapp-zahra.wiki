@@ -14,11 +14,46 @@ Wanneer je JS schrijft, bevind je je al in een global scope. Er bestaat maar é�
 
 Variabelen die binnen een function gedefinieerd zijn, zitten in een local scope. En ze hebben een verschillende scope voor elke aanroeping van dat function. Je kunt ook nesten en meerdere local scopes in een local scope hebben.
 
+**Voorbeeld:**
+
+```
+// Global scope
+function rodeAuto() {
+    // Dit is de eerste local scope
+    function blauweAuto(){
+        // Dit is de tweede local scope
+    }
+}
+
+// Global scope
+function meerkleurigeAuto() {
+    // Dit is de derde local scope
+}
+// Global scope
+```
+
 <img src="images/scope.png" width="300px">
 
 ## Context
 
 Terwijl Scope refereert naar de zichtbaarheid van variabelen, refereert context naar een object. In een object refereert de keyword ‘this’ naar een specifiek object en biedt een interface naar de eigenschappen en methoden die lid zijn van dat object. Wanneer een functie wordt uitgevoerd, verwijst de keyword ‘this’ naar het object waarin de functie wordt uitgevoerd.
+
+**Voorbeeld:**
+
+```
+merk = 'apple';
+
+var krijgen = {
+    merk = 'samsung',
+    krijgMerk: function(){
+        return merk;
+    }
+};
+
+console.log(krijgen.krijgMerk() ); // apple
+```
+
+Wat er hierboven gebeurt is dat we gewoon **apple** terug te zien krijgen. We maken eerst een global variable aan genaamd merk. Vervolgens maken we _krijgen_ aan. In de object _krijgen_ is _merk_ een property van _krijgen_, en geen variabele. Wanneer er in functions een reference gemaakt wordt naar een variabele, zoekt de Javascript engine de scope chain en geeft de eerste match weer.
 
 ### Bronnen:
 
