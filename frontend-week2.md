@@ -6,7 +6,7 @@
 
 ## CSS
 
-<img src="images/css.png" width="600px" height="510px">
+<img src="images/css.png" width="600px" height="500px">
 
 ## JS
 
