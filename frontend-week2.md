@@ -2,11 +2,11 @@
 
 ## HTML
 
-<img src="images/html.png" width="300px">
+<img src="images/html.png" width="600px">
 
 ## CSS
 
-<img src="images/css1.png" width="300px">
+<img src="images/css1.png" width="600px">
 
 <img src="images/css.png" width="300px">
 
