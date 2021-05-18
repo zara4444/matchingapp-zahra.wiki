@@ -8,7 +8,7 @@ Hier zien we alleen de content van mijn app.
 ## CSS
 
 Hier zien we de inhoud van mijn app, met een CSS-laag er bovenop, die de app wat aangenamer maakt om naar te kijken.
-<img src="images/css.png" width="600px" height="500px">
+<img src="images/css.png" width="600px">
 
 ## JS
 
