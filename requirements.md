@@ -1,10 +1,11 @@
 # Requirements List
 
-Wanneer ik binnen de app ben, wil ik een overzicht zien van mensen, zodat ik hen kan liken of disliken.
+Wanneer ik voor het allereerst in de app land, wil ik een account kunnen maken en inloggen en uitloggen.
 
 - Ik land op de homepagina.
-- Ik zie een lijst van gebruikers.
-- Ik kijk naar hun favoriete boek.
-- Het spreekt me aan en ik druk op de checkbox.
-- Vervolgens klik ik op de knop 'like this person'.
-- De gelikete persoon verschijnt nu in de pagina 'liked people'.
+- Ik zie een formulier waar ik mee kan inloggen.
+- Ik zie ook een 'register' knop voor als ik nog geen account heb.
+- Ik maak een account aan en voer mijn naam, een foto van mij en mijn favoriete boek in.
+- Vervolgens maak ik het account.
+- Ik land op mijn profielpagina, waar ik mijn gegevens zie.
+- Ik kan uitloggen door op de 'log out' knop te klikken.
